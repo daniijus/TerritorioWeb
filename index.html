@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Territorio Web | Páginas web claras para negocios y profesionales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F5F5;
+            color: #4A4A4A;
+            scroll-behavior: smooth;
+        }
+        .text-primary { color: #1F3D2B; }
+        .bg-primary { background-color: #1F3D2B; }
+        .bg-accent { background-color: #3E7C59; }
+        .border-accent { border-color: #3E7C59; }
+        
+        .btn-primary {
+            background-color: #3E7C59;
+            color: white;
+            transition: opacity 0.2s;
+            cursor: pointer;
+        }
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+        
+        .package-card {
+            background: white;
+            border: 1px solid #E5E5E5;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .package-recommended {
+            border: 2px solid #3E7C59;
+            position: relative;
+        }
+        .recommended-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #3E7C59;
+            color: white;
+            padding: 2px 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* Botón Flotante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: #25D366;
+            color: white;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 100;
+            transition: transform 0.2s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Botón de WhatsApp Flotante -->
+    <a href="https://wa.me/529514069368?text=Hola,%20vengo%20de%20tu%20web%20Territorio%20Web%20y%20me%20gustaría%20solicitar%20información." class="whatsapp-float" target="_blank" aria-label="Contacto por WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.67-1.614-.918-2.214-.242-.585-.487-.506-.67-.515-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.067 2.877 1.215 3.076.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Navegación -->
+    <nav class="bg-white border-b border-gray-200 py-4 sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
+            <span class="text-xl font-bold text-primary tracking-tight">Territorio Web</span>
+            <div class="space-x-6">
+                <a href="#solucion" class="text-sm font-medium hover:text-primary">Solución</a>
+                <a href="#proceso" class="text-sm font-medium hover:text-primary">Proceso</a>
+                <a href="#paquetes" class="text-sm font-medium hover:text-primary">Precios</a>
+                <a href="#contacto" class="text-sm font-medium hover:text-primary">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="py-20 md:py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-primary mb-6">
+                Páginas web claras para negocios y profesionales
+            </h1>
+            <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+                Diseño web funcional para quienes necesitan credibilidad, orden y contactos reales.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contacto" class="btn-primary px-8 py-4 rounded-sm font-semibold text-lg">
+                    Solicitar propuesta
+                </a>
+                <a href="https://wa.me/529514069368?text=Hola,%20me%20gustaría%20consultar%20por%20un%20proyecto%20web." target="_blank" class="border border-gray-300 px-8 py-4 rounded-sm font-semibold text-lg hover:bg-gray-50 flex items-center justify-center gap-2">
+                    Hablar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EL PROBLEMA Y LA SOLUCIÓN -->
+    <section id="solucion" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <!-- El problema -->
+                <div>
+                    <h2 class="text-2xl font-bold text-primary mb-6">El problema actual</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Muchos negocios y profesionales dependen solo de redes sociales o páginas improvisadas. Esto dificulta comunicar bien sus servicios y recibir contactos serios de clientes reales.
+                    </p>
+                </div>
+                <!-- Nuestra solución -->
+                <div>
+                    <h2 class="text-2xl font-bold text-primary mb-8">Nuestra solución</h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center text-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Web profesional y ordenada</h4>
+                                <p class="text-sm text-gray-600">Estructura clara que transmite seriedad y facilita la navegación.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center text-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Mensaje claro para clientes</h4>
+                                <p class="text-sm text-gray-600">Tus servicios explicados de forma directa, sin confusiones.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center text-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Contacto fácil y directo</h4>
+                                <p class="text-sm text-gray-600">Formulario simple que convierte visitantes en clientes reales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-8 font-bold text-accent text-lg italic leading-snug">
+                        En Territorio Web, la estética es una consecuencia de la función perfecta.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary mb-2 text-center">Un proceso técnico, sin sorpresas</h2>
+            <p class="text-center text-gray-500 mb-16">Transparencia en cada etapa del desarrollo.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">01</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Propuesta clara</h3>
+                    <p class="text-sm text-gray-600">Definimos el alcance exacto y objetivos del sitio.</p>
+                </div>
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">02</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Anticipo y arranque</h3>
+                    <p class="text-sm text-gray-600">Formalización del proyecto y recepción de material.</p>
+                </div>
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">03</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Estructura del sitio</h3>
+                    <p class="text-sm text-gray-600">Diagramación del flujo de usuario y jerarquía.</p>
+                </div>
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">04</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Construcción</h3>
+                    <p class="text-sm text-gray-600">Desarrollo técnico y aplicación del diseño visual.</p>
+                </div>
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">05</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Revisión</h3>
+                    <p class="text-sm text-gray-600">Ajustes finales basados en tu retroalimentación.</p>
+                </div>
+                <div class="bg-white p-6 border border-gray-100 shadow-sm">
+                    <div class="text-accent text-3xl font-bold mb-2">06</div>
+                    <h3 class="font-bold text-gray-800 mb-2">Entrega final</h3>
+                    <p class="text-sm text-gray-600">Puesta en marcha y capacitación básica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAQUETES -->
+    <section id="paquetes" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary text-center mb-16">Paquetes de Servicio</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 items-stretch mb-12">
+                <!-- Paquete 1 -->
+                <div class="package-card p-8 rounded-sm">
+                    <div class="flex-grow">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Presencia Profesional</h3>
+                        <div class="text-2xl font-bold text-primary mb-4">$4,500 MXN</div>
+                        <p class="text-xs text-gray-500 mb-6 font-semibold uppercase">Precio de lanzamiento</p>
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Sitio web de 1 página</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Secciones clave</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Diseño responsive</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Formulario funcional</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> 1 ronda de ajustes</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/529514069368?text=Hola,%20me%20interesa%20el%20paquete%20Presencia%20Profesional%20de%20$4,500%20MXN." target="_blank" class="border border-gray-300 text-gray-700 block text-center py-3 rounded-sm font-bold hover:bg-gray-50 transition-colors mt-auto">
+                        Quiero este paquete
+                    </a>
+                </div>
+
+                <!-- Paquete 2 (Recomendado) -->
+                <div class="package-card package-recommended p-8 rounded-sm shadow-sm">
+                    <div class="recommended-badge">Recomendado</div>
+                    <div class="flex-grow">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Proyecto Profesional</h3>
+                        <div class="text-2xl font-bold text-primary mb-4">$7,500 MXN</div>
+                        <p class="text-xs text-gray-500 mb-6 font-semibold uppercase">Precio de lanzamiento</p>
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center font-semibold text-primary"><span class="mr-2 text-accent">✓</span> Hasta 5 páginas</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Estructura profesional</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Optimización de textos</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Formularios funcionales</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> 2 rondas de ajustes</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/529514069368?text=Hola,%20me%20interesa%20el%20paquete%20Proyecto%20Profesional%20de%20$7,500%20MXN." target="_blank" class="btn-primary block text-center py-3 rounded-sm font-bold mt-auto">
+                        Quiero este paquete
+                    </a>
+                </div>
+
+                <!-- Paquete 3 -->
+                <div class="package-card p-8 rounded-sm">
+                    <div class="flex-grow">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Proyecto Estratégico</h3>
+                        <div class="text-2xl font-bold text-primary mb-4">$11,500 MXN</div>
+                        <p class="text-xs text-gray-500 mb-6 font-semibold uppercase">Precio de lanzamiento</p>
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> 6–8 páginas</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Sección de publicaciones</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Integraciones específicas</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> Estructura escalable</li>
+                            <li class="flex items-center"><span class="mr-2 text-accent">✓</span> 2–3 rondas de ajustes</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/529514069368?text=Hola,%20me%20interesa%20el%20paquete%20Proyecto%20Estratégico%20de%20$11,500%20MXN." target="_blank" class="border border-gray-300 text-gray-700 block text-center py-3 rounded-sm font-bold hover:bg-gray-50 transition-colors mt-auto">
+                        Quiero este paquete
+                    </a>
+                </div>
+            </div>
+
+            <!-- SECCIÓN PRESENCIA LOCAL -->
+            <div class="bg-gray-50 border border-gray-200 p-8 md:p-12 rounded-sm mt-16">
+                <div class="max-w-4xl mx-auto">
+                    <div class="text-center mb-10">
+                        <h2 class="text-2xl md:text-3xl font-bold text-primary mb-4">Presencia Local en Google Maps</h2>
+                        <p class="text-lg text-gray-600 font-medium">Configuración profesional de tu perfil de negocio para visibilidad geográfica directa.</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-12">
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-4 uppercase text-xs tracking-widest">Para quién es este servicio</h4>
+                            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+                                Diseñado específicamente para negocios con ubicación física o servicios a domicilio que necesitan aparecer correctamente cuando un cliente busca lo que ofrecen en su zona, evitando configuraciones erróneas que resulten en suspensiones.
+                            </p>
+                            
+                            <h4 class="font-bold text-gray-800 mb-4 uppercase text-xs tracking-widest">Qué incluye</h4>
+                            <ul class="space-y-3 text-sm text-gray-600">
+                                <li class="flex items-start"><span class="mr-2 text-accent">●</span> Alta o reclamo formal de propiedad del perfil de negocio.</li>
+                                <li class="flex items-start"><span class="mr-2 text-accent">●</span> Configuración técnica de categorías, horarios y zona de servicio.</li>
+                                <li class="flex items-start"><span class="mr-2 text-accent">●</span> Redacción de descripción profesional optimizada (formato corto).</li>
+                                <li class="flex items-start"><span class="mr-2 text-accent">●</span> Carga inicial de fotografías de fachada, interiores o servicios.</li>
+                                <li class="flex items-start"><span class="mr-2 text-accent">●</span> Entrega de checklist para gestión y mantenimiento del perfil.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white p-6 border border-gray-100 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-bold text-red-700 mb-4 uppercase text-xs tracking-widest">Lo que NO incluye</h4>
+                                <ul class="space-y-2 text-xs text-gray-500 mb-8">
+                                    <li>• Garantía de aparecer en los primeros tres lugares.</li>
+                                    <li>• Gestión mensual de reseñas o publicaciones de noticias.</li>
+                                    <li>• Servicio de fotografía profesional en sitio.</li>
+                                    <li>• Promesa de aumento porcentual de ventas automáticas.</li>
+                                    <li>• Campañas de anuncios pagados (Google Ads).</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="text-center pt-6 border-t border-gray-50">
+                                <a href="#contacto" class="inline-block w-full border-2 border-primary text-primary px-10 py-3 rounded-sm font-bold hover:bg-primary hover:text-white transition-all">
+                                    Cotizar servicio local
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center mt-12 text-sm text-gray-500 italic">
+                Los paquetes no incluyen dominio, hosting, correos corporativos, creación de contenido, SEO avanzado, mantenimiento posterior, funcionalidades especiales ni servicios legales. Cualquier servicio adicional se cotiza por separado.
+            </p>
+        </div>
+    </section>
+
+    <!-- NO INCLUYE -->
+    <section class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-2xl font-bold text-primary mb-12 text-center uppercase tracking-wide">
+                ❌ COSAS QUE NO INCLUYEN LOS PAQUETES
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-x-12 gap-y-8">
+                <div class="space-y-4">
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">1️⃣ Dominio</h4>
+                        <p class="text-sm text-gray-600">No incluido. Compra de dominio (.com, .mx), renovaciones o transferencias.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">2️⃣ Hosting / Servidor</h4>
+                        <p class="text-sm text-gray-600">No incluido. Pago mensual/anual de hosting o mantenimiento del servidor.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">3️⃣ Correos corporativos</h4>
+                        <p class="text-sm text-gray-600">No incluido. Google Workspace, Outlook empresarial o configuraciones.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">4️⃣ SEO avanzado</h4>
+                        <p class="text-sm text-gray-600">No incluido. Investigación de palabras clave o estrategias de posicionamiento.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">5️⃣ Creación de contenido</h4>
+                        <p class="text-sm text-gray-600">No incluido. Redacción extensa, fotografía, video o diseño de logotipo.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">6️⃣ Redes sociales</h4>
+                        <p class="text-sm text-gray-600">No incluido. Instagram, FB, TikTok o automatizaciones de Meta.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">7️⃣ Cambios ilimitados</h4>
+                        <p class="text-sm text-gray-600">No incluido. Rondas de ajustes claramente limitadas en cada paquete.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">8️⃣ Mantenimiento posterior</h4>
+                        <p class="text-sm text-gray-600">No incluido. Actualizaciones futuras o cambios de precios posteriores.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">9️⃣ Funcionalidades especiales</h4>
+                        <p class="text-sm text-gray-600">No incluido. Tiendas online, pasarelas de pago o sistemas de reserva.</p>
+                    </div>
+                    <div class="border-b border-gray-200 pb-2">
+                        <h4 class="font-bold text-gray-800">10️⃣ Aspectos legales</h4>
+                        <p class="text-sm text-gray-600">No incluido. Aviso de privacidad o términos y condiciones legales.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-white p-6 border-l-4 border-accent shadow-sm">
+                <p class="text-sm leading-relaxed text-gray-700 italic">
+                    "Esta comunicación explícita busca mantener la transparencia en la propuesta y contrato. El dominio y el hosting son activos del cliente, no del desarrollador."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary mb-4 text-center">Inicia tu proyecto</h2>
+            <p class="text-center text-gray-600 mb-10">
+                Cuéntame brevemente sobre tu negocio y qué servicio te interesa para enviarte una propuesta formal.
+            </p>
+            
+            <form action="https://formspree.io/f/mykldynv" method="POST" id="contactForm" class="space-y-6 bg-white p-8 rounded-sm shadow-sm border border-gray-200">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Nombre</label>
+                    <input type="text" name="nombre" required class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accent">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Tipo de negocio o proyecto</label>
+                    <input type="text" name="negocio" required placeholder="Ej. Restaurante, Consultoría, etc." class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accent">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Correo electrónico</label>
+                    <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accent">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">¿Qué necesitas?</label>
+                    <textarea name="mensaje" rows="4" required class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accent"></textarea>
+                </div>
+                <input type="text" name="_gotcha" style="display:none">
+                <button type="submit" class="w-full btn-primary py-4 rounded-sm font-bold text-lg">
+                    Enviar mensaje
+                </button>
+                <p id="formFeedback" class="hidden text-center text-sm font-medium text-accent mt-4"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="text-xl font-bold mb-4">Territorio Web</div>
+            <p class="text-gray-400 text-sm mb-8">Diseño web funcional y profesional.</p>
+            <div class="text-xs text-gray-500">
+                &copy; 2024 Territorio Web. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        const feedback = document.getElementById('formFeedback');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            feedback.classList.remove('hidden');
+            feedback.textContent = "Enviando mensaje...";
+            feedback.className = "text-center text-sm font-medium text-gray-500 mt-4";
+
+            const data = new FormData(form);
+            
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    feedback.textContent = "¡Mensaje enviado con éxito! Te contactaré pronto.";
+                    feedback.className = "text-center text-sm font-medium text-accent mt-4";
+                    form.reset();
+                } else {
+                    feedback.textContent = "No se pudo enviar el mensaje. Inténtalo de nuevo.";
+                    feedback.className = "text-center text-sm font-medium text-red-500 mt-4";
+                }
+            } catch (error) {
+                feedback.textContent = "Error de conexión.";
+                feedback.className = "text-center text-sm font-medium text-red-500 mt-4";
+            }
+        });
+    </script>
+
+</body>
+</html>
